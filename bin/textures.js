@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 
-// https://github.com/cpietsch/vikus-viewer-script
+// https://github.com/vikusviewer/vikus-viewer-script
 // by Christopher Pietsch 2020
 import textures from "../src/textures.js";
 
@@ -59,7 +59,7 @@ const argv = yargs(hideBin(process.argv))
   .alias("q", "quiet")
   .help("h")
   .alias("h", "help")
-  .epilogue('For more info, visit https://github.com/cpietsch/vikus-viewer-script')
+  .epilogue('For more info, visit https://github.com/vikusviewer/vikus-viewer-script')
   .argv;
 
 const inputPath = argv._[0];

@@ -1,6 +1,6 @@
 # vikus-viewer-script
 
-The script will generate textures and spritesheet assets which are needed for the [vikus-viewer](https://github.com/cpietsch/vikus-viewer).
+The script will generate textures and spritesheet assets which are needed for the [vikus-viewer](https://github.com/vikusviewer/vikus-viewer).
 
 ## Requirements
 
@@ -25,7 +25,7 @@ npm install -g vikus-viewer-script
 Or you can download or clone this repo and install the required node packages:
 
 ```sh
-git clone https://github.com/cpietsch/vikus-viewer-script
+git clone https://github.com/vikusviewer/vikus-viewer-script
 cd vikus-viewer-script
 npm install
 ```
@@ -46,7 +46,7 @@ If your source images are in multiple formats or have multiple file extensions y
 
 You are now finished in preparing the textures and spritesheets!
 
-Copy the folder 1024, 4096 and sprites inside data into your /data folder of your [vikus-viewer](https://github.com/cpietsch/vikus-viewer) instance. After a successful run you can delete the tmp folder.
+Copy the folder 1024, 4096 and sprites inside data into your /data folder of your [vikus-viewer](https://github.com/vikusviewer/vikus-viewer) instance. After a successful run you can delete the tmp folder.
 
 _A note for collections of 5000+ items_: In the default configuration the script will generate sprites at the maximum dimensions of 128x128px. For faster loading time and collections with a lot of items, you should adjust the resolution of the sprites by using the `--spriteSize` flag to e.g. 90.
 
@@ -93,10 +93,10 @@ Examples:
   vikus-viewer-script "/path/to/large/images/*.jpg"  create VV textures from jpgs
   vikus-viewer-script "/images/*.jpg" --quiet        minimal output
 
-For more info, visit https://github.com/cpietsch/vikus-viewer-script
+For more info, visit https://github.com/vikusviewer/vikus-viewer-script
 ```
 ## /similarity-js
-Those files are for generating a TSNE layout which can be used as an alternative to the timeline-view in VIKUS Viewer. More on how to use this script can be found [below](https://github.com/cpietsch/vikus-viewer-script#usage-t-sneumap-script). Since the script is written in JavaScript its capability is limited to smaller collections. For larger collections you can use the python script below.
+Those files are for generating a TSNE layout which can be used as an alternative to the timeline-view in VIKUS Viewer. More on how to use this script can be found [below](https://github.com/vikusviewer/vikus-viewer-script#usage-t-sneumap-script). Since the script is written in JavaScript its capability is limited to smaller collections. For larger collections you can use the python script below.
 
 ## /similarity-python
 Here you will find a small python notebook which can be used to generate a similarity layout using UMAP. You can run this notebook on [Google Colab](https://colab.research.google.com/) or on your local machine.
@@ -126,5 +126,5 @@ Alternatively Run the UMAP script UMAP is an experimental new version of way to 
 node umap.js -i /path/to/images
 ```
 
-`/path/to/images` should be pointed to low res images (made with the texture script) in the 1024px resolution. After you run the script a `tsne.csv` will be generated. Copy the csv into the data folder of your VIKUS Viewer instance. Then you can add layouts or remove the timeline layout in the [loader.layout](https://github.com/cpietsch/vikus-viewer-data/blob/master/vangogh/config.json#L10) section of the config.json.
+`/path/to/images` should be pointed to low res images (made with the texture script) in the 1024px resolution. After you run the script a `tsne.csv` will be generated. Copy the csv into the data folder of your VIKUS Viewer instance. Then you can add layouts or remove the timeline layout in the [loader.layout](https://github.com/vikusviewer/vikus-viewer-data/blob/master/vangogh/config.json#L10) section of the config.json.
 To add your custom layout add this entry: `{"title": "Similarity", "url": "tsne.csv" }`

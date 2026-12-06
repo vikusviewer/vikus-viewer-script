@@ -14,11 +14,11 @@
     "textures",
     "image-processing"
   ],
-  "homepage": "https://github.com/cpietsch/vikus-viewer-script",
+  "homepage": "https://github.com/vikusviewer/vikus-viewer-script",
   "license": "ISC",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/cpietsch/vikus-viewer-script.git"
+    "url": "git+https://github.com/vikusviewer/vikus-viewer-script.git"
   },
   "bin": {
     "vikus-viewer-script": "bin/textures.js",
