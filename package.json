@@ -15,7 +15,7 @@
     "image-processing"
   ],
   "homepage": "https://github.com/vikusviewer/vikus-viewer-script",
-  "license": "ISC",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/vikusviewer/vikus-viewer-script.git"
